@@ -1,0 +1,239 @@
+[
+  {
+    "username": "ninox",
+    "usernameLower": "ninox",
+    "passwordSalt": "e4a3272e4de40df789384f06b71f6e22",
+    "passwordHash": "99238f0f28c8ea51fe14e495a23df6f582a7bd43e150868cdce03833b5630e9d33d7c8e4195e1851a89d00751ad4da0ba669f90fa76e23a30f8680048b506479",
+    "loadout": {
+      "primary": "koshka",
+      "secondary": "laser_sword"
+    },
+    "settings": {
+      "aimAssist": true,
+      "firingMode": "drag_to_rotate",
+      "mpFiringMode": "advanced",
+      "weaponClassModes": {
+        "ar": "ads",
+        "smg": "ads",
+        "shotgun": "hipfire",
+        "lmg": "ads",
+        "sniper": "ads",
+        "pistol": "hipfire"
+      },
+      "adsMode": "hold",
+      "oneTapAim": false,
+      "oneTapAdsFire": true,
+      "oneTapAdsFireTiming": "after_ads",
+      "syncAdsFov": true,
+      "adsFovCurve": 55,
+      "fixedRightFireBtn": false,
+      "rightFireRotation": true,
+      "adsBtnRotation": true,
+      "shotgunHipfireBehavior": "hipfire_button",
+      "boltActionPreInput": false,
+      "fixedJoystick": true,
+      "displayLeftFire": "always",
+      "mistouchPrevention": true,
+      "autoSprint": false,
+      "sprintSensitivity": 68,
+      "quickRunFromProne": true,
+      "jumpClimbCombined": true,
+      "fastClimb": true,
+      "quickExecution": true,
+      "secondaryFireMode": "tap",
+      "fastThrow": false,
+      "continuousThrow": false,
+      "slideHint": "slide",
+      "fov": 81,
+      "weaponFovOffset": 72,
+      "allowWeaponInspect": true,
+      "enemyScopeFlash": true,
+      "minimapSoundVisual": true,
+      "teammateMarkers": true,
+      "crosshairMode": "dynamic",
+      "adsGunKick": 60,
+      "adsViewKick": 60,
+      "adsRecoilRotation": 60,
+      "hipGunKick": 75,
+      "hipViewKick": 75,
+      "hipRecoilRotation": 75,
+      "sensitivityPreset": "medium",
+      "rotationMode": "speed_accel",
+      "speedAcceleration": 70,
+      "sensitivitySwitch": "while_opening_ads",
+      "linkWithResolution": true,
+      "cameraSensitivity": 90,
+      "cameraSens": {
+        "standard": 90,
+        "ads": 105,
+        "tactical": 100,
+        "tacScope": 82,
+        "sniper": 58,
+        "scope3x": 64,
+        "scope4x": 52,
+        "scope6x": 42,
+        "scope8x": 32
+      },
+      "firingSens": {
+        "standard": 95,
+        "ads": 110,
+        "tactical": 104,
+        "tacScope": 86,
+        "sniper": 62,
+        "scope3x": 68,
+        "scope4x": 56,
+        "scope6x": 45,
+        "scope8x": 35
+      },
+      "gyroscope": false,
+      "gyroMode": "off",
+      "gyroSensitivity": 100,
+      "gyroInvertX": false,
+      "gyroInvertY": false,
+      "gyroCameraSens": {
+        "standard": 100,
+        "ads": 115,
+        "tactical": 105,
+        "tacScope": 86,
+        "sniper": 62,
+        "scope3x": 68,
+        "scope4x": 54,
+        "scope6x": 44,
+        "scope8x": 35
+      },
+      "gyroFiringSens": {
+        "standard": 115,
+        "ads": 120,
+        "tactical": 110,
+        "tacScope": 90,
+        "sniper": 66,
+        "scope3x": 72,
+        "scope4x": 58,
+        "scope6x": 48,
+        "scope8x": 38
+      },
+      "graphicsQuality": "high",
+      "frameRateCap": "max",
+      "shadows": true,
+      "depthOfField": true,
+      "bloom": true,
+      "ragdoll": true,
+      "antiAliasing": true,
+      "realisticScope": true,
+      "highResRendering": true,
+      "volume": 0.65,
+      "muted": false,
+      "sfxVolume": 0.85,
+      "uiVolume": 0.7,
+      "ambientVolume": 0.45,
+      "voiceChat": "team",
+      "micVolume": 0.8,
+      "speakerVolume": 0.85,
+      "hitSoundEnhance": true,
+      "footstepBoost": true,
+      "tacticalAlerts": true,
+      "showTouchControls": true,
+      "hudLayout": {
+        "joystick": {
+          "x": 11,
+          "y": 74,
+          "size": 100,
+          "opacity": 85
+        },
+        "autoSprint": {
+          "x": 11,
+          "y": 50,
+          "size": 90,
+          "opacity": 85
+        },
+        "leftFire": {
+          "x": 18,
+          "y": 58,
+          "size": 88,
+          "opacity": 85
+        },
+        "fire": {
+          "x": 22,
+          "y": 40,
+          "size": 100,
+          "opacity": 85
+        },
+        "crouch": {
+          "x": 30,
+          "y": 88,
+          "size": 100,
+          "opacity": 85
+        },
+        "prone": {
+          "x": 37,
+          "y": 88,
+          "size": 100,
+          "opacity": 85
+        },
+        "ads": {
+          "x": 84,
+          "y": 26,
+          "size": 100,
+          "opacity": 85
+        },
+        "climb": {
+          "x": 91,
+          "y": 35,
+          "size": 92,
+          "opacity": 85
+        },
+        "jump": {
+          "x": 91,
+          "y": 51,
+          "size": 100,
+          "opacity": 85
+        },
+        "slide": {
+          "x": 77,
+          "y": 54,
+          "size": 100,
+          "opacity": 85
+        },
+        "inspect": {
+          "x": 64,
+          "y": 54,
+          "size": 88,
+          "opacity": 85
+        },
+        "swap": {
+          "x": 71,
+          "y": 76,
+          "size": 100,
+          "opacity": 85
+        },
+        "reload": {
+          "x": 84,
+          "y": 79,
+          "size": 100,
+          "opacity": 85
+        },
+        "exitBtn": {
+          "x": 90,
+          "y": 6,
+          "size": 92,
+          "opacity": 90
+        },
+        "settingsBtn": {
+          "x": 95,
+          "y": 6,
+          "size": 92,
+          "opacity": 90
+        }
+      }
+    },
+    "friends": [],
+    "incomingRequests": [],
+    "outgoingRequests": [],
+    "createdAt": 1796374816824,
+    "equippedSkinId": "default_crimson",
+    "customSkins": [],
+    "weaponSkins": [],
+    "equippedWeaponSkins": {},
+    "weaponElimEffects": {}
+  }
+]

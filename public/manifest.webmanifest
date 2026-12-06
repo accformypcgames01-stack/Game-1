@@ -1,0 +1,9 @@
+{
+  "name": "CIVIL WAR",
+  "short_name": "CIVIL WAR",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#090c12",
+  "theme_color": "#090c12"
+}

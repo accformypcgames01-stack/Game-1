@@ -1,0 +1,8 @@
+{
+  "name": "Remix Velocity Ops",
+  "description": "A competitive 3D shooter featuring fluid, high-speed movement mechanics inspired by mobile combat classics for online and offline play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
